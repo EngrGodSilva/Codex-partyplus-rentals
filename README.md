@@ -12,7 +12,7 @@ The page expects these supplied files in an `assets/` folder at the repository r
 - `service-canopies-tables.jpg`
 - `service-generator.jpg`
 
-The video poster also acts as its fallback. The GitHub connector used for this change cannot upload local binary files, so add the five supplied media files to `assets/` before publishing to display the images and video.
+The five supplied media files are committed in `assets/`. The hero video uses `hero-poster.jpg` as its poster fallback.
 
 ## Enquiry storage
 
